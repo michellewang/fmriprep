@@ -23,3 +23,4 @@ jobs:
           parser-location: fmriprep.cli.parser:_build_parser
           output-path: descriptor.json
           token: ${{ secrets.TOKEN }}
+          updates-str: '{"name": "fmriprep"}' # since the parser doesn't set prog=
